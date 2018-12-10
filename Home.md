@@ -29,3 +29,9 @@ Semaphore as a generalized lock
 Monitor as a dependency lock 
 
 Event base vs Thread manager?
+
+
+Public-Private Social Networks:
+Flavio Chierichetti, Alessandro Epasto, Ravi Kumar, Silvio Lattanzi, and Vahab Mirrokni. 2015. Efficient Algorithms for Public-Private Social Networks. In Proceedings of the 21th ACM SIGKDD International Conference on Knowledge Discovery and Data Mining (KDD '15). ACM, New York, NY, USA, 139-148. DOI: https://doi.org/10.1145/2783258.2783354
+
+
